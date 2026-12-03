@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-mintlocale — SigmaOS mintlocale component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-mintlocale — SigmaOS mintlocale component SigmaOS-native component
 //!
 //! Line-based `key = value` / `key: value` parser with comment support; deterministic BTreeMap output.
 //! Principles: single responsibility, fail-fast, defensive programming,
