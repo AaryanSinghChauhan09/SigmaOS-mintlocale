@@ -3,6 +3,7 @@ name = "sigmaos_mintlocale"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+description = "locale.gen locale generation tool for SigmaOS"
 
 [dependencies]
 
