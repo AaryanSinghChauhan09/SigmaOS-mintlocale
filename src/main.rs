@@ -17,21 +17,26 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: mintlocale <command> [options]\n\
+const USAGE: &str = "usage: mintlocale <command> [options]\n\
          commands:\n\
          \x20 list [file]\n\
          \x20 generate [--target DIR] [file]\n\
-         \x20 status [--target DIR] [file]"
-    );
+         \x20 status [--target DIR] [file]";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     if args.is_empty() || args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let cmd = args[0].as_str();
     if !matches!(cmd, "list" | "generate" | "status") {
