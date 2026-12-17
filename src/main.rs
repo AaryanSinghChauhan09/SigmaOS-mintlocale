@@ -7,6 +7,9 @@
 //!
 //! Defaults: file `/etc/locale.gen`, target `/usr/lib/locale`.
 
+#![forbid(unsafe_code)]
+#![deny(clippy::all)]
+
 use std::path::PathBuf;
 use std::process::ExitCode;
 
