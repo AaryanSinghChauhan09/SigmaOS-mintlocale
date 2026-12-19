@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mintlocale-maintenance
-description: Maintain SigmaOS-mintlocale (system): Part of SigmaOS multi-repository architecture.
+description: "Maintain SigmaOS-mintlocale (system): Part of SigmaOS multi-repository architecture."
 ---
 
 # SigmaOS-mintlocale Maintenance & Parity Skill
