@@ -3,7 +3,7 @@ name = "SigmaOS-mintlocale"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Part of SigmaOS multi-repository architecture."
+description = "Locale entry parser and generator (mintlocale locale.list model)"
 upstream = []
 
 [contract]

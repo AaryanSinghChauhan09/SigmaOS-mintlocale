@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Locale entry parser and generator (mintlocale locale.list model)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-mintlocale` · Version `0.1.0` · Kind `locale_manager` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

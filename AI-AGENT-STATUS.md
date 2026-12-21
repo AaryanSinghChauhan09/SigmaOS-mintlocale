@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-mintlocale
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Locale entry parser and generator (mintlocale locale.list model)
 - **Implementation:** Rust — 4 source file(s), ~559 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs(status): add generated What's-next block (maturity + milestone) (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: sync skills/ mirror + STATUS.md status fields from registry (2026-12-21)
+- **Working tree:** 2 uncommitted change(s)
 
 ## Connection status
 
