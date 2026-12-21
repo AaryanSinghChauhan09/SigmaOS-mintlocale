@@ -4,7 +4,7 @@ Part of SigmaOS multi-repository architecture
 
 ## Overview
 
-`SigmaOS-mintlocale` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-mintlocale` — Locale entry parser and generator (mintlocale locale.list model). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
