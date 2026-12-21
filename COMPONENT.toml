@@ -7,7 +7,7 @@ description = "Locale entry parser and generator (mintlocale locale.list model)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-mintlocale"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
