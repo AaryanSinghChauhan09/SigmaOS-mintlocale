@@ -1,6 +1,6 @@
 # SigmaOS-mintlocale
 
-- **Description:** Part of SigmaOS multi-repository architecture.
+- **Description:** Locale entry parser and generator (mintlocale locale.list model)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~504 non-empty LOC
 - **Tests:** `tests/` present
