@@ -4,7 +4,7 @@ Part of SigmaOS multi-repository architecture
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-mintlocale`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
