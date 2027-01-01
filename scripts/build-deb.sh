@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Locale entry parser and generator (mintlocale locale.list model)
- Locale entry parser and generator (mintlocale locale.list model)
+ SigmaOS component: Locale entry parser and generator (mintlocale locale.list model)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
