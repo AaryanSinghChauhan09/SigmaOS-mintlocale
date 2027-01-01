@@ -1,0 +1,1 @@
+**SigmaOS-mintlocale** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-mintlocale/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
