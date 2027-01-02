@@ -1,6 +1,7 @@
 ## SigmaOS-mintlocale
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mintlocale — Development Plan
 - [mintlocale_Wiki](mintlocale_Wiki.md) — SigmaOS-mintlocale Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-mintlocale — Regression Matrix
 - [SIGMAOS-MINTLOCALE_Wiki](SIGMAOS-MINTLOCALE_Wiki.md) — SigmaOS-SigmaOS-mintlocale Component Wiki
